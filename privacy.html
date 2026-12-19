@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>プライバシーポリシー｜社内稟議管理 本番</title>
+<meta name="description" content="社内稟議管理 本番のプライバシーポリシー。Google ユーザーデータの取り扱いを説明します。">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="favicon.svg" alt="">社内稟議管理 本番</a>
+    <nav class="site" aria-label="サイト内">
+      <ul>
+        <li><a href="index.html">概要</a></li>
+        <li><a href="privacy.html" aria-current="page">プライバシーポリシー</a></li>
+        <li><a href="terms.html">利用規約</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+<h1>プライバシーポリシー</h1>
+  <p class="muted small">対象：社内稟議管理 本番　運営者：社内稟議管理 運営担当<br>
+  制定日：2026年12月19日　最終更新日：2026年12月19日</p>
+
+  <p>このプライバシーポリシーは、登録された社内の関係者が使う稟議システム「社内稟議管理 本番」（以下「本アプリ」）が、利用者の Google アカウントから得るデータ（以下「Google ユーザーデータ」）と、その他の情報をどのように取得・利用・保存・共有するかを説明するものです。</p>
+
+  <h2>1. 求める権限（スコープ）と目的</h2>
+  <table>
+    <thead><tr><th>権限（スコープ）</th><th>取得するもの</th><th>利用目的</th></tr></thead>
+    <tbody>
+      <tr>
+        <td><code>openid</code><br><code>email</code></td>
+        <td>Google アカウントの識別子、メールアドレス、メールアドレスが確認済みかどうか、組織のアカウントの場合はそのドメイン名</td>
+        <td>登録された関係者本人であることの確認、権限の判定、申請者・承認者としての記録</td>
+      </tr>
+      <tr>
+        <td><code>https://www.googleapis.com/auth/spreadsheets.readonly</code></td>
+        <td>稟議の台帳として運営者が指定した Google スプレッドシートの内容</td>
+        <td>全店舗を閲覧する権限を持つ利用者の画面に、稟議の一覧と詳細をすばやく表示すること</td>
+      </tr>
+    </tbody>
+  </table>
+  <p><strong>スプレッドシートの権限の範囲：</strong>Google の仕組みでは、この権限は、利用者が閲覧できるすべての Google スプレッドシートの読み取りを認めるものです。本アプリが読み取るのは、運営者が指定した稟議の台帳だけです。利用者の個人のスプレッドシートを探したり、読み取ったりする機能はありません。編集・削除もできません。</p>
+  <p>この権限はログインのときに利用者全員に求めます。全店舗を閲覧する権限を持たない利用者については、受け取ったアクセス用の情報を使用せず、保存もしません。この権限を許可しない場合も、登録された利用者は本アプリを利用できます（一覧などの表示に時間がかかることがあります）。</p>
+  <p>本アプリは、Gmail、Google ドライブ内の個人のファイル、カレンダー、連絡先への権限を利用者に求めません。</p>
+
+  <h2>2. 利用者が入力する情報</h2>
+  <p>申請者名、所属、申請の内容、金額、添付資料、承認や差戻しの結果とコメントなど、稟議に必要な情報を取り扱います。</p>
+
+  <h2>3. 保存する場所と期間</h2>
+  <table>
+    <thead><tr><th>情報</th><th>保存場所</th><th>期間</th></tr></thead>
+    <tbody>
+      <tr><td>利用者の登録情報（メールアドレス、Google アカウントの識別子、氏名、所属、権限）</td><td>本アプリの設定（Google Apps Script）</td><td>利用登録を終了し、運営者が削除するまで</td></tr>
+      <tr><td>ログインの情報（メールアドレス、識別子、スプレッドシートの読み取りを続けるための更新用トークン）</td><td>本アプリのサーバー側（Google Apps Script）</td><td>ログアウトまで。ログアウトしない場合も、ログインから最長90日で無効になります</td></tr>
+      <tr><td>ログイン状態を示す番号、短時間だけ有効なアクセストークン（約1時間）</td><td>利用者のブラウザ</td><td>ログアウトまで。アクセストークンは、タブを閉じたときにも消えます</td></tr>
+      <tr><td>表示を速くするための一覧・詳細の控え</td><td>利用者のブラウザ</td><td>ログアウトまで（新しい内容に順次置き換わります）</td></tr>
+      <tr><td>稟議の内容、添付資料、承認の履歴（申請者・承認者のメールアドレスを含みます）</td><td>運営者が管理する Google スプレッドシートと Google ドライブ</td><td>社内の記録として必要な期間</td></tr>
+    </tbody>
+  </table>
+  <p>更新用トークンは、利用者のブラウザや画面には渡しません。Google アカウントのパスワードを本アプリが受け取ることはありません。</p>
+
+  <h2>4. 共有・第三者への提供</h2>
+  <ul>
+    <li><strong>社内の関係者：</strong>稟議の内容と、申請者・承認者の氏名やメールアドレスは、承認と記録のため、権限を持つ社内の関係者（承認者、閲覧権限を持つ方、管理者）が閲覧します。通知のメールにも含まれます。</li>
+    <li><strong>利用しているサービス：</strong>本アプリは Google のサービス（Apps Script、スプレッドシート、ドライブ、メール）の上で動作します。承認者への通知には、通知を届けるためのクラウドサービス（Cloudflare など）を使う場合があり、通知先のメールアドレスと申請の概要を送ります。</li>
+    <li><strong>第三者：</strong>上記のほか、法令に基づく場合を除き、第三者に提供しません。販売もしません。</li>
+    <li><strong>広告・AI：</strong>Google ユーザーデータを、広告の配信、信用の判定、AI・機械学習モデルの学習に使いません。</li>
+  </ul>
+
+  <h2>5. 人による閲覧</h2>
+  <p>運営者が、利用者の Google アカウントの権限を使ってスプレッドシートなどを閲覧することはありません。運営者と権限を持つ関係者が閲覧するのは、稟議の記録として本アプリに登録された情報と、利用者の登録情報です。</p>
+
+  <h2>6. Google API サービスのユーザーデータに関するポリシーへの準拠</h2>
+  <p>本アプリが Google API から受け取った情報の利用と、他のアプリへの転送は、<a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>（限定的使用の要件〔Limited Use requirements〕を含む）に従います。</p>
+  <p class="small muted">The use and transfer to any other app of information received from Google APIs by this app ("社内稟議管理 本番") will adhere to the Google API Services User Data Policy, including the Limited Use requirements.</p>
+
+  <h2>7. 情報の保護</h2>
+  <ul>
+    <li>通信は HTTPS で暗号化されます。</li>
+    <li>利用できるのは登録された関係者だけです。操作のたびに、サーバー側で登録と権限を確認します。</li>
+    <li>ブラウザに保存された情報は、その端末を使える人に見られるおそれがあります。離席時は画面をロックし、共用の端末では使用後にログアウトしてください。</li>
+  </ul>
+
+  <h2>8. 利用の停止・許可の取り消し・削除</h2>
+  <ul>
+    <li><strong>ログアウト：</strong>画面右上のメニューからログアウトすると、サーバー側のログインの情報と、その端末のブラウザに保存された一覧・詳細の控えを削除します。</li>
+    <li><strong>Google 側での取り消し：</strong>Google アカウントの「サードパーティ製のアプリとサービス」（表記は変わる場合があります）から「社内稟議管理 本番」を選び、アクセス権を削除できます。</li>
+    <li><strong>登録情報の確認・訂正・削除：</strong>下記の問い合わせ先へ連絡してください。本人であることを確認のうえ対応します。稟議の記録は、社内の記録として保存が必要な範囲で残ります。</li>
+  </ul>
+
+  <h2>9. このサイトについて</h2>
+  <p>このサイトは説明用の静的なページだけで、Cookie・アクセス解析・広告・外部のスクリプトを使っていません。GitHub Pages で公開しており、GitHub がセキュリティのために閲覧者の IP アドレスを記録する場合があります。</p>
+
+  <h2>10. 改定</h2>
+  <p>このポリシーを改定する場合は、このページで内容と最終更新日をお知らせします。Google ユーザーデータの利用目的や取り扱いを変更する場合は、変更の前にお知らせし、必要な場合は改めて利用者の同意を得ます。</p>
+
+  <h2>11. お問い合わせ</h2>
+  <p>運営者：社内稟議管理 運営担当<br>問い合わせ先：<a href="mailto:kondo@good-future.jp">kondo@good-future.jp</a></p>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <ul>
+        <li><a href="index.html">概要</a></li>
+        <li><a href="privacy.html">プライバシーポリシー</a></li>
+        <li><a href="terms.html">利用規約</a></li>
+    </ul>
+    <p>© 2026 社内稟議管理 運営担当</p>
+  </div>
+</footer>
+</body>
+</html>
